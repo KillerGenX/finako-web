@@ -131,7 +131,10 @@ export interface CopyBundle {
     primaryCta: string;
     secondaryCta: string;
     linkedinUrl: string;
+    companyLinkedinUrl: string;
+    companyLinkedinLabel: string;
     githubUrl: string;
+    credentials: Array<{ value: string; label: string }>;
     footerNote: string;
     rights: string;
   };
@@ -477,12 +480,19 @@ export const COPY: Record<Lang, CopyBundle> = {
     founder: {
       title: "Mari bangun sistem yang benar-benar dipakai.",
       name: "Teguh Prasetyo",
-      role: "Founder Finako · Enterprise Solution Architect & Applied AI Builder",
-      bio: "Saya merancang arsitektur solusi enterprise dan membangun perangkat lunak end-to-end — mulai dari tata kelola AI dan automasi pra-penjualan hingga aplikasi operasional harian.",
-      primaryCta: "Hubungi via LinkedIn Finako",
+      role: "Founder Finako · Enterprise Solutions Architect & Applied AI Builder",
+      bio: "Berpengalaman 9+ tahun di infrastruktur Cloud, Network, IoT, dan IT Security B2B. Di luar peran enterprise, saya mendirikan Finako untuk membangun sistem AI terukur dan software operasional end-to-end.",
+      primaryCta: "Hubungi via LinkedIn",
       secondaryCta: "Lihat GitHub KillerGenX",
-      linkedinUrl: "https://linkedin.com/company/finako-ai",
+      linkedinUrl: "https://www.linkedin.com/in/teguhpraasetyo",
+      companyLinkedinUrl: "https://linkedin.com/company/finako-ai",
+      companyLinkedinLabel: "Finako LinkedIn",
       githubUrl: "https://github.com/KillerGenX",
+      credentials: [
+        { value: "9+ thn", label: "B2B Solutions, Cloud, Network & IT Security" },
+        { value: "Google Cloud", label: "Google for Startups Cloud Program (2025)" },
+        { value: "Sertifikasi", label: "IBM Enterprise Design Thinking · ISC2 · Fortinet" },
+      ],
       footerNote: "Dibangun statis untuk Cloudflare Pages · Siap tayang di finako.me",
       rights: "© 2026 Finako. Seluruh hak cipta dilindungi.",
     },
@@ -826,12 +836,19 @@ export const COPY: Record<Lang, CopyBundle> = {
     founder: {
       title: "Let us build systems teams actually run.",
       name: "Teguh Prasetyo",
-      role: "Founder, Finako · Enterprise Solution Architect & Applied AI Builder",
-      bio: "I architect enterprise solutions and ship end-to-end software — from AI governance and pre-sales automation to daily operational platforms.",
-      primaryCta: "Connect on Finako LinkedIn",
+      role: "Founder, Finako · Enterprise Solutions Architect & Applied AI Builder",
+      bio: "9+ years designing B2B Cloud, Network, IoT, and IT Security infrastructure. Through Finako, I build governed enterprise AI systems and operational SaaS end to end.",
+      primaryCta: "Connect on LinkedIn",
       secondaryCta: "Explore KillerGenX GitHub",
-      linkedinUrl: "https://linkedin.com/company/finako-ai",
+      linkedinUrl: "https://www.linkedin.com/in/teguhpraasetyo",
+      companyLinkedinUrl: "https://linkedin.com/company/finako-ai",
+      companyLinkedinLabel: "Finako LinkedIn",
       githubUrl: "https://github.com/KillerGenX",
+      credentials: [
+        { value: "9+ yrs", label: "B2B Solutions, Cloud, Network & IT Security" },
+        { value: "Google Cloud", label: "Google for Startups Cloud Program (2025)" },
+        { value: "Credentials", label: "IBM Enterprise Design Thinking · ISC2 · Fortinet" },
+      ],
       footerNote: "Static export built for Cloudflare Pages · Ready for finako.me",
       rights: "© 2026 Finako. All rights reserved.",
     },

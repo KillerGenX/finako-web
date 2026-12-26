@@ -118,10 +118,34 @@ export function FounderFooter({ copy }: FounderFooterProps) {
               <p className="mt-1.5 text-[14px] leading-relaxed text-[var(--text-secondary)]">
                 {copy.founder.role}
               </p>
+
+              <dl className="mt-5 divide-y divide-[var(--border-hairline)] border-y border-[var(--border-hairline)]">
+                {copy.founder.credentials.map((cred) => (
+                  <div
+                    key={cred.value}
+                    className="flex flex-col gap-0.5 py-2.5 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"
+                  >
+                    <dt className="shrink-0 font-mono text-[11.5px] font-medium text-[var(--text-primary)] tabular-nums">
+                      {cred.value}
+                    </dt>
+                    <dd className="text-[12.5px] text-[var(--text-secondary)] sm:text-right">
+                      {cred.label}
+                    </dd>
+                  </div>
+                ))}
+              </dl>
+
               <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-1 font-mono text-[12px] text-[var(--text-muted)]">
                 <span>finako.me</span>
                 <span aria-hidden="true">·</span>
-                <span>Applied AI & Enterprise Software</span>
+                <a
+                  href={copy.founder.companyLinkedinUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition-colors hover:text-[var(--text-primary)]"
+                >
+                  {copy.founder.companyLinkedinLabel}
+                </a>
               </div>
             </div>
           </div>
@@ -153,6 +177,14 @@ export function FounderFooter({ copy }: FounderFooterProps) {
                 className="transition-colors hover:text-[var(--text-primary)]"
               >
                 LinkedIn
+              </a>
+              <a
+                href={copy.founder.companyLinkedinUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-colors hover:text-[var(--text-primary)]"
+              >
+                {copy.founder.companyLinkedinLabel}
               </a>
               <a
                 href={copy.founder.githubUrl}
